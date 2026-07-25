@@ -1,0 +1,24 @@
+info:
+  name: Create Note
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: http://localhost:8080/notes
+  body:
+    type: json
+    data: |-
+      {
+        "title": "minha anotação",
+        "content": "deu certo"
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
